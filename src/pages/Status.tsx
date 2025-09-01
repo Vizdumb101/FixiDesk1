@@ -145,12 +145,13 @@ const Status = () => {
   };
 
   const getStatusBadge = (status: string) => {
-    const variants: Record<string, { variant: string; className?: string }> = {
+    const variants: Record<string, { variant: "default" | "destructive" | "outline" | "secondary"; className?: string }> = {
       operational: { variant: "outline", className: "text-green-600 border-green-200" },
       partial_outage: { variant: "outline", className: "text-yellow-600 border-yellow-200" },
       major_outage: { variant: "outline", className: "text-red-600 border-red-200" },
       investigating: { variant: "outline", className: "text-blue-600 border-blue-200" },
-      resolved: { variant: "outline", className: "text-green-600 border-green-200" }
+      resolved: { variant: "outline", className: "text-green-600 border-green-200" },
+      minor: { variant: "outline", className: "text-yellow-600 border-yellow-200" }
     };
     
     return variants[status] || { variant: "outline" };

@@ -21,9 +21,7 @@ export default defineConfig(({ mode }) => ({
     globals: true,
   },
   plugins: [
-    react({
-      fastRefresh: true,
-    }),
+    react(),
     mode === 'development' &&
     componentTagger(),
   ].filter(Boolean),
