@@ -62,7 +62,8 @@ const integrations = [
 ];
 
 export default function Settings() {
-  const { user } = useAuth();
+  const auth = useAuth();
+  const user = auth?.user;
   const { profile, loading: profileLoading, updateProfile } = useProfile();
   const { toast } = useToast();
   const [loading, setLoading] = useState(false);

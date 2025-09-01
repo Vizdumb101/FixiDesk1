@@ -10,6 +10,7 @@ export function AuthGuard({ children }: AuthGuardProps) {
   // Temporarily disable authentication for testing
   return <>{children}</>;
   
+  /* TODO: Re-enable authentication when ready
   const { isAuthenticated, loading } = useAuth();
   const location = useLocation();
 
@@ -30,4 +31,5 @@ export function AuthGuard({ children }: AuthGuardProps) {
   }
 
   return <>{children}</>;
+  */
 }

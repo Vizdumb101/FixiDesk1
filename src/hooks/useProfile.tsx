@@ -16,7 +16,8 @@ interface Profile {
 }
 
 export function useProfile() {
-  const { user } = useAuth();
+  const auth = useAuth();
+  const user = auth?.user;
   const [profile, setProfile] = useState<Profile | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);

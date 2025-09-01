@@ -24,7 +24,8 @@ export default function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
-  const { signIn } = useAuth();
+  const auth = useAuth();
+  const { signIn } = auth;
   const navigate = useNavigate();
   const location = useLocation();
   
